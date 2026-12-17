@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091322">
+<meta name="description" content="빛을 모아 어둠 속 미로를 탈출하는 무료 웹게임. WOOSPIK ARCADE.">
+<title>LUMEN VAULT · 빛의 미궁 | WOOSPIK ARCADE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#143143,#091322 52%);color:#eef8ff;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;min-height:100vh}a{color:#a5d9d4;text-decoration:none}button{font:inherit;font-weight:750;color:#dbeef8;cursor:pointer;border:1px solid #365362;background:#132b3a;border-radius:10px;padding:10px 14px;touch-action:manipulation}button:hover:not(:disabled){background:#224657}button:disabled{opacity:.42;cursor:default}button:focus-visible,a:focus-visible{outline:2px solid #f9d179;outline-offset:3px}.wrap{max-width:1020px;margin:auto;padding:18px 22px 32px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}.brand{font-weight:900;letter-spacing:1px}.brand b{color:#74efd4}.intro{margin:25px 0 18px}.intro h1{font-weight:950;letter-spacing:-1.7px;font-size:clamp(32px,5vw,54px);line-height:1;margin:5px 0}.intro h1 span{color:#78efd2}.intro p{margin:8px 0;color:#a6bccd;font-size:14px}.eyebrow{letter-spacing:3px;color:#e7bf72;font-size:11px;font-weight:850}.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;align-items:start}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}.stat{background:#102533;border:1px solid #294653;border-radius:10px;padding:9px 12px;min-width:0}.stat small{display:block;color:#9bb5c5;font-size:11px}.stat strong{font-size:clamp(17px,3vw,23px);line-height:1.5;color:#f2fcff;font-variant-numeric:tabular-nums;white-space:nowrap}.board{position:relative;border:1px solid #355566;border-radius:14px;overflow:hidden;background:#06101a;box-shadow:0 14px 45px #0006}.board canvas{display:block;width:100%;aspect-ratio:1;max-width:100%;touch-action:none}.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#071724ce;padding:20px;text-align:center;backdrop-filter:blur(3px)}.overlay[hidden]{display:none}.overlay .inner{max-width:330px}.overlay h2{font-size:clamp(24px,5vw,38px);line-height:1.16;margin:8px 0;color:#eafff8}.overlay p{color:#b4ccd8;margin:10px 0 18px;font-size:14px}.primary{background:#78efd2;color:#092d26;border-color:#78efd2;min-width:128px}.primary:hover:not(:disabled){background:#a6ffea}.panel{background:#102331;border:1px solid #294653;border-radius:14px;padding:15px}.panel h2{font-size:17px;margin:0 0 10px}.panel p,.panel li{font-size:13px;color:#aec4d1;line-height:1.6}.panel ul{padding-left:18px;margin:10px 0}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0}.actions button{flex:1}.pulse{background:#302b35;border-color:#806b46;color:#ffdb92}.dpad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(2,45px);gap:5px;justify-content:center;margin:12px auto}.dpad button{font-size:21px;padding:0;line-height:1;touch-action:none}.dpad .up{grid-column:2}.dpad .left{grid-row:2;grid-column:1}.dpad .down{grid-row:2;grid-column:2}.dpad .right{grid-row:2;grid-column:3}.legend{display:grid;gap:7px;margin:11px 0;font-size:12px;color:#b2cbd5}.legend span{display:flex;align-items:center;gap:7px}.dot{width:11px;height:11px;display:inline-block;border-radius:50%;background:#75efd4;box-shadow:0 0 10px #75efd4}.diamond{width:10px;height:10px;background:#ffd17a;transform:rotate(45deg);display:inline-block}.gate{width:11px;height:11px;border:2px solid #e38d9d;display:inline-block;border-radius:2px}.message{color:#d4e5e9;font-size:13px;min-height:2.9em;padding:9px 3px;line-height:1.45}.best{font-size:12px;color:#9bb5c5;border-top:1px solid #2a4351;padding-top:12px;margin-top:14px}.best strong{color:#ffda91}.footer{color:#8da3b7;font-size:12px;padding-top:17px}.key{color:#e4f2f4;font-weight:700}@media(max-width:720px){.wrap{padding:12px 12px 20px}.top{font-size:12px}.intro{margin:19px 0 12px}.layout{grid-template-columns:1fr}.side{display:flex;flex-direction:column}.stats{gap:5px}.stat{padding:6px 8px}.stat small{font-size:10px}.panel{padding:12px}.controls{order:-1}.dpad{grid-template-columns:repeat(3,58px);grid-template-rows:repeat(2,48px);margin:8px auto}.actions{margin:5px 0}.message{min-height:0}.instructions{margin-top:8px}.intro p{font-size:13px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><a href="../index.html" class="brand">WOOSPIK <b>ARCADE</b></a><a href="../index.html">← 게임 목록</a></header>
+<section class="intro"><div class="eyebrow">004 / MAZE ADVENTURE</div><h1>LUMEN <span>VAULT</span></h1><p>빛의 미궁 · 어둠 속 에너지 결정을 모아 봉인된 출구를 열어라.</p></section>
+<div class="layout"><section aria-label="게임 화면">
+<div class="stats"><div class="stat"><small>구역</small><strong id="stage">1 / 3</strong></div><div class="stat"><small>빛 결정</small><strong id="cores">0 / 3</strong></div><div class="stat"><small>점수</small><strong id="score">0</strong></div><div class="stat"><small>시간</small><strong id="time">0:00</strong></div></div>
+<div class="board"><canvas id="canvas" width="640" height="640" aria-label="빛의 미궁 지도"></canvas><div id="overlay" class="overlay"><div class="inner"><div class="eyebrow" id="overline">LUMEN VAULT</div><h2 id="overlayTitle">빛을 찾아 탈출하라</h2><p id="overlayText">결정 3개를 모으면 출구가 열립니다. 탐색 펄스로 전체 길을 잠시 확인하세요.</p><button class="primary" id="overlayAction">게임 시작</button></div></div></div>
+<div id="message" class="message" role="status" aria-live="polite">방향키 또는 화면의 방향 버튼으로 이동합니다.</div>
+</section><aside class="panel side">
+<div class="controls"><h2>조작</h2><div class="actions"><button class="pulse" id="pulse" disabled>탐색 펄스 · 3</button><button id="pause" disabled>일시정지</button><button id="restart" disabled>다시 시작</button></div><div class="dpad" aria-label="이동 버튼"><button class="up" data-dir="up" aria-label="위로 이동">▲</button><button class="left" data-dir="left" aria-label="왼쪽 이동">◀</button><button class="down" data-dir="down" aria-label="아래로 이동">▼</button><button class="right" data-dir="right" aria-label="오른쪽 이동">▶</button></div></div>
+<div class="instructions"><h2>탈출 규칙</h2><div class="legend"><span><i class="dot"></i> 탐험가 · 현재 위치</span><span><i class="diamond"></i> 빛 결정 · 시야 확장</span><span><i class="gate"></i> 봉인된 출구</span></div><ul><li>각 구역의 결정 3개를 모아 출구를 여세요.</li><li>탐색 펄스는 구역마다 3회. 전체 지도를 2.5초 동안 밝힙니다.</li><li>세 구역을 모두 탈출하세요. 이동 횟수가 적을수록 보너스가 큽니다.</li></ul><p><span class="key">↑↓←→ / WASD</span> 이동<br><span class="key">Space</span> 펄스 · <span class="key">P</span> 일시정지</p><div class="best">최고 점수 <strong id="best">0</strong><br>이 브라우저에 저장됩니다.</div></div>
+</aside></div><div class="footer">WOOSPIK 독립 웹게임 · 무가입 무료 플레이</div>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), canvas=$('canvas'), ctx=canvas.getContext('2d');
+const SIZE=[13,15,17], DIR={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]}, KEY='woospik-lumen-vault-best-v1';
+let best=0;try{best=Math.max(0,Number(localStorage.getItem(KEY))||0)}catch{}
+let stage=0, n=13, grid=[], player={x:1,y:1}, exit={x:11,y:11}, crystals=[], seen=new Set(), cores=0, charges=3, moves=0, score=0, state='ready', pulseUntil=0, accumulated=0, started=0, lastFrame=0, overlayFn=()=>{};
+const key=(x,y)=>y*n+x;
+function shuffle(items){for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]]}return items}
+function makeMaze(){
+ n=SIZE[stage];grid=Array.from({length:n},()=>Array(n).fill(1));grid[1][1]=0;const stack=[[1,1]];
+ while(stack.length){const [x,y]=stack.at(-1);const options=shuffle(Object.values(DIR).filter(([dx,dy])=>{const X=x+dx*2,Y=y+dy*2;return X>0&&Y>0&&X<n-1&&Y<n-1&&grid[Y][X]}));if(!options.length){stack.pop();continue}const [dx,dy]=options[0];grid[y+dy][x+dx]=0;grid[y+dy*2][x+dx*2]=0;stack.push([x+dx*2,y+dy*2])}
+ // Add a few passage loops to give the player alternate routes.
+ let candidates=[];for(let y=1;y<n-1;y++)for(let x=1;x<n-1;x++)if(grid[y][x]&&((x%2===0&&y%2===1&&!grid[y][x-1]&&!grid[y][x+1])||(y%2===0&&x%2===1&&!grid[y-1][x]&&!grid[y+1][x])))candidates.push([x,y]);
+ shuffle(candidates).slice(0,stage+2).forEach(([x,y])=>grid[y][x]=0);
+ player={x:1,y:1};exit={x:n-2,y:n-2};
+ const spots=[];for(let y=1;y<n-1;y+=2)for(let x=1;x<n-1;x+=2)if(x+y>=6&&!(x===exit.x&&y===exit.y))spots.push({x,y});
+ crystals=shuffle(spots).slice(0,3);seen=new Set();cores=0;charges=3;moves=0;pulseUntil=0;reveal();
+}
+function reveal(){const radius=2+cores*.65;for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(Math.hypot(x-player.x,y-player.y)<=radius+.7)seen.add(key(x,y))}
+function elapsed(){return accumulated+(state==='playing'?performance.now()-started:0)}
+function format(ms){const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function hud(){$('stage').textContent=(stage+1)+' / 3';$('cores').textContent=cores+' / 3';$('score').textContent=score.toLocaleString('ko-KR');$('time').textContent=format(elapsed());$('pulse').textContent='탐색 펄스 · '+charges;$('pulse').disabled=state!=='playing'||charges===0;$('pause').disabled=!['playing','paused'].includes(state);$('pause').textContent=state==='paused'?'계속하기':'일시정지';$('restart').disabled=state==='ready';$('best').textContent=best.toLocaleString('ko-KR')}
+function say(t){$('message').textContent=t}
+function overlay(k,t,d,b,fn){$('overline').textContent=k;$('overlayTitle').textContent=t;$('overlayText').textContent=d;$('overlayAction').textContent=b;overlayFn=fn;$('overlay').hidden=false}
+function run(){state='playing';started=performance.now();$('overlay').hidden=true;hud();draw()}
+function start(){stage=0;score=0;accumulated=0;makeMaze();run();say('빛 결정을 찾아 미궁을 탐험하세요.')}
+function move(dir){if(state!=='playing')return;const [dx,dy]=DIR[dir],x=player.x+dx,y=player.y+dy;if(grid[y]?.[x]!==0){say('벽입니다. 다른 길을 찾아보세요.');return}player={x,y};moves++;const i=crystals.findIndex(c=>c.x===x&&c.y===y);if(i!==-1){crystals.splice(i,1);cores++;score+=150;say(cores===3?'모든 결정을 모았습니다! 초록색 출구로 이동하세요.':'결정 획득! 시야가 넓어졌습니다.')}else{say('결정 '+cores+'/3 · 이동 '+moves+'회')}
+ reveal();if(x===exit.x&&y===exit.y){if(cores===3){finishStage();return}say('봉인된 출구입니다. 남은 빛 결정을 먼저 모으세요.')}hud();draw();
+}
+function finishStage(){accumulated=elapsed();pulseUntil=0;const bonus=Math.max(100,700-moves*3)+charges*60;score+=bonus;if(stage===SIZE.length-1){state='won';if(score>best){best=score;try{localStorage.setItem(KEY,String(best))}catch{}}overlay('MISSION COMPLETE','미궁 탈출 성공!', '최종 점수 '+score.toLocaleString('ko-KR')+'점 · 소요 시간 '+format(accumulated),'새 게임',start);say('모든 구역을 탈출했습니다.');}else{state='between';overlay('ZONE '+(stage+1)+' CLEARED','구역 탈출 성공!', '보너스 '+bonus+'점 · 다음 미궁이 더 커집니다.','다음 구역',()=>{stage++;makeMaze();run();say('새로운 구역에 도착했습니다.')});say('구역 '+(stage+1)+' 완료.')}hud();draw()}
+function pulse(){if(state!=='playing'||charges===0||performance.now()<pulseUntil)return;charges--;pulseUntil=performance.now()+2500;say('탐색 펄스! 전체 지도가 2.5초 동안 드러납니다.');hud();draw()}
+function togglePause(){if(state==='playing'){accumulated=elapsed();state='paused';pulseUntil=0;overlay('PAUSED','일시정지','준비되면 탐험을 계속하세요.','계속하기',run);hud();draw()}else if(state==='paused'){run()}}
+function draw(){
+ const w=canvas.width,step=w/n,now=performance.now(),full=state==='playing'&&now<pulseUntil;
+ ctx.fillStyle='#06111b';ctx.fillRect(0,0,w,w);
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){const a=x*step,b=y*step,d=Math.hypot(x-player.x,y-player.y),lit=full||d<=2+cores*.65+.7,known=seen.has(key(x,y));if(!lit&&!known){ctx.fillStyle='#0a1722';ctx.fillRect(a+1,b+1,step-2,step-2);continue}
+ if(grid[y][x]){ctx.fillStyle=lit?'#244b5a':'#142b39';ctx.fillRect(a+1,b+1,step-2,step-2);ctx.fillStyle=lit?'#386474':'#203744';ctx.fillRect(a+2,b+2,step-4,2)}else{ctx.fillStyle=lit?'#13313b':'#0c202c';ctx.fillRect(a,b,step,step);ctx.strokeStyle=lit?'#26434b':'#152f3a';ctx.lineWidth=.8;ctx.strokeRect(a+.5,b+.5,step-1,step-1)}}
+ const visible=(x,y)=>full||seen.has(key(x,y));
+ const cx=x=>(x+.5)*step,cy=y=>(y+.5)*step;
+ if(visible(exit.x,exit.y)){const X=cx(exit.x),Y=cy(exit.y);ctx.strokeStyle=cores===3?'#7bf6bd':'#e38d9d';ctx.fillStyle=cores===3?'#235445':'#3e2b3e';ctx.lineWidth=3;ctx.fillRect(X-step*.29,Y-step*.32,step*.58,step*.64);ctx.strokeRect(X-step*.29,Y-step*.32,step*.58,step*.64);ctx.fillStyle=ctx.strokeStyle;ctx.fillRect(X-2,Y-2,4,4)}
+ for(const c of crystals){if(!visible(c.x,c.y))continue;const X=cx(c.x),Y=cy(c.y);ctx.save();ctx.translate(X,Y);ctx.rotate(Math.PI/4);ctx.shadowColor='#ffcb67';ctx.shadowBlur=15;ctx.fillStyle='#ffce75';ctx.fillRect(-step*.16,-step*.16,step*.32,step*.32);ctx.shadowBlur=0;ctx.fillStyle='#fff2bd';ctx.fillRect(-step*.10,-step*.10,step*.11,step*.11);ctx.restore()}
+ const X=cx(player.x),Y=cy(player.y),r=step*.28;ctx.save();ctx.shadowBlur=19;ctx.shadowColor='#74efd4';ctx.fillStyle='#79f2d6';ctx.beginPath();ctx.arc(X,Y,r,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle='#e9fff9';ctx.beginPath();ctx.arc(X-r*.27,Y-r*.25,r*.35,0,Math.PI*2);ctx.fill();ctx.restore();
+ if(full){ctx.strokeStyle='#ffd17a';ctx.lineWidth=3;ctx.strokeRect(3,3,w-6,w-6)}
+}
+const keyMap={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};
+let lastKey=0;
+document.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key; if(keyMap[k]||k===' '||k==='p'){if(e.target.tagName==='BUTTON'&&k===' '){return}e.preventDefault();if(keyMap[k]){const now=performance.now();if(!e.repeat||now-lastKey>=95){lastKey=now;move(keyMap[k])}}else if(!e.repeat){if(k===' ')pulse();else togglePause()}}});
+let held=null,heldTimer=null;function stopHold(){if(heldTimer)clearTimeout(heldTimer);heldTimer=null;held=null}
+document.querySelectorAll('[data-dir]').forEach(b=>{b.addEventListener('pointerdown',e=>{if(e.button!==0)return;e.preventDefault();stopHold();b.setPointerCapture(e.pointerId);held=b.dataset.dir;move(held);const tick=()=>{if(held){move(held);heldTimer=setTimeout(tick,120)}};heldTimer=setTimeout(tick,300)});['pointerup','pointercancel','lostpointercapture'].forEach(t=>b.addEventListener(t,stopHold));b.addEventListener('click',e=>{if(e.detail===0)move(b.dataset.dir)})});
+$('overlayAction').addEventListener('click',()=>{overlayFn();if(state==='playing')$('overlayAction').blur()});$('pulse').onclick=pulse;$('pause').onclick=togglePause;$('restart').onclick=start;window.addEventListener('blur',()=>{stopHold();if(state==='playing')togglePause()});document.addEventListener('visibilitychange',()=>{if(document.hidden){stopHold();if(state==='playing')togglePause()}});
+function frame(now){if(now-lastFrame>=100){lastFrame=now;if(state==='playing'){$('time').textContent=format(elapsed());draw()}}requestAnimationFrame(frame)}
+makeMaze();hud();draw();overlay('LUMEN VAULT','빛을 찾아 탈출하라','결정 3개를 모으면 출구가 열립니다. 탐색 펄스로 전체 길을 잠시 확인하세요.','게임 시작',start);requestAnimationFrame(frame);
+</script></body></html>
